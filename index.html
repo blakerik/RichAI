@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loadline Assurance | Non-Functional Testing</title>
+  <meta name="description" content="Specialist non-functional testing: performance, load, resilience, security and accessibility testing, plus a free NFR generator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath d='M5 22 L11 16 L15 19 L21 10 L27 14' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Loadline Assurance home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M5 22 L11 16 L15 19 L21 10 L27 14"/></svg>
+        <span>Loadline<span class="brand-sub">Assurance</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#generator">NFR Generator</a>
+        <a href="#about">About</a>
+        <a class="btn btn-sm" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Non-functional testing specialists</p>
+          <h1>Know your system will hold up <em>before</em> your customers find out it won't.</h1>
+          <p class="lead">Performance, load, resilience, security and accessibility testing for teams shipping systems that can't afford to fall over. We turn vague "it should be fast" into measurable requirements, then prove you meet them.</p>
+          <div class="cta-row">
+            <a class="btn" href="#generator">Generate your NFRs, free</a>
+            <a class="btn btn-ghost" href="#contact">Book a discovery call</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>p95</strong><span>response times, not averages</span></li>
+            <li><strong>10×</strong><span>peak load stress profiles</span></li>
+            <li><strong>RTO/RPO</strong><span>proven, not assumed</span></li>
+          </ul>
+        </div>
+        <div class="hero-chart" aria-hidden="true">
+          <div class="chart-card">
+            <div class="chart-head">
+              <span class="dot"></span> Load test · checkout journey
+              <span class="pill">PASS</span>
+            </div>
+            <svg viewBox="0 0 400 200" preserveAspectRatio="none">
+              <line class="sla" x1="0" y1="60" x2="400" y2="60"/>
+              <text class="sla-label" x="396" y="54" text-anchor="end">SLA p95 800ms</text>
+              <path class="users" d="M0 190 L80 150 L160 110 L240 70 L320 70 L400 70"/>
+              <path class="rt" d="M0 170 L40 168 L80 165 L120 160 L160 158 L200 150 L240 140 L280 128 L320 122 L360 120 L400 118"/>
+            </svg>
+            <div class="chart-legend">
+              <span><i class="k-users"></i>Virtual users</span>
+              <span><i class="k-rt"></i>p95 response time</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2>Every "-ility", tested properly</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Performance &amp; load testing</h3>
+            <p>Realistic workload models built from production analytics. Load, stress, soak, spike and breakpoint tests using JMeter, k6, Gatling or LoadRunner.</p>
+          </article>
+          <article class="card">
+            <h3>Scalability &amp; capacity planning</h3>
+            <p>Find the knee in the curve. Validate auto-scaling policies and forecast infrastructure needs against your growth plans.</p>
+          </article>
+          <article class="card">
+            <h3>Resilience &amp; chaos engineering</h3>
+            <p>Failover, DR rehearsals and controlled fault injection to prove your RTO and RPO, and your runbooks, actually work.</p>
+          </article>
+          <article class="card">
+            <h3>Security testing</h3>
+            <p>OWASP-aligned assessment, dependency and configuration scanning, and coordination of CREST penetration tests.</p>
+          </article>
+          <article class="card">
+            <h3>Accessibility &amp; usability</h3>
+            <p>WCAG 2.2 AA audits combining automated tooling with manual assistive-technology testing.</p>
+          </article>
+          <article class="card">
+            <h3>NFR definition &amp; test strategy</h3>
+            <p>Workshops that turn stakeholder expectations into SMART, testable non-functional requirements and a risk-based test strategy.</p>
+          </article>
+          <article class="card">
+            <h3>Observability &amp; APM</h3>
+            <p>Dynatrace, Datadog, New Relic, Grafana and OpenTelemetry instrumentation, so bottlenecks get diagnosed, not just detected.</p>
+          </article>
+          <article class="card">
+            <h3>Performance in CI/CD</h3>
+            <p>Automated performance gates in your pipeline that catch regressions on every build, not weeks before go-live.</p>
+          </article>
+          <article class="card">
+            <h3>Test leadership</h3>
+            <p>Interim NFT lead and test manager cover, team mentoring, and assurance for programmes going through go-live.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section id="approach" class="section alt">
+      <div class="wrap">
+        <p class="eyebrow">Approach</p>
+        <h2>From vague worries to evidence</h2>
+        <ol class="steps">
+          <li><span class="num">01</span><h3>Discover</h3><p>Understand business-critical journeys, risk appetite, volumes and the architecture under test.</p></li>
+          <li><span class="num">02</span><h3>Define</h3><p>Agree measurable NFRs and workload models. Every requirement gets a number and a test.</p></li>
+          <li><span class="num">03</span><h3>Build</h3><p>Scripts, test data, environments and monitoring, set up as reusable, version-controlled assets.</p></li>
+          <li><span class="num">04</span><h3>Execute &amp; analyse</h3><p>Run the test profiles, correlate with APM and infrastructure metrics, and find root causes.</p></li>
+          <li><span class="num">05</span><h3>Report &amp; embed</h3><p>A clear go-live recommendation in plain English, plus pipeline gates so it stays fixed.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- GENERATOR -->
+    <section id="generator" class="section">
+      <div class="wrap">
+        <p class="eyebrow">Free tool</p>
+        <h2>NFR Generator</h2>
+        <p class="section-lead">Answer a few questions about your system and get a starter set of measurable, testable non-functional requirements, with targets derived from your volumes. Export to CSV or Markdown and paste them into Jira, Confluence or your test strategy.</p>
+
+        <div class="gen-grid">
+          <form id="nfr-form" class="gen-form" novalidate>
+            <fieldset>
+              <legend>System</legend>
+              <label>Project / system name
+                <input name="project" type="text" value="Customer Portal" maxlength="80">
+              </label>
+              <div class="row2">
+                <label>System type
+                  <select name="systemType">
+                    <option value="web">Web application</option>
+                    <option value="ecommerce">E-commerce / payments</option>
+                    <option value="api">API / microservices</option>
+                    <option value="mobile">Mobile app + backend</option>
+                    <option value="batch">Batch / data platform</option>
+                  </select>
+                </label>
+                <label>Business criticality
+                  <select name="criticality">
+                    <option value="low">Low: internal tool</option>
+                    <option value="medium" selected>Medium: customer-facing</option>
+                    <option value="high">High: revenue-critical</option>
+                    <option value="critical">Mission-critical</option>
+                  </select>
+                </label>
+              </div>
+              <label>Hosting
+                <select name="hosting">
+                  <option value="cloud">Public cloud (AWS / Azure / GCP)</option>
+                  <option value="hybrid">Hybrid</option>
+                  <option value="onprem">On-premises</option>
+                </select>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Volumes</legend>
+              <div class="row2">
+                <label>Peak concurrent users
+                  <input name="concurrentUsers" type="number" min="1" value="2000">
+                </label>
+                <label>Total registered users
+                  <input name="totalUsers" type="number" min="1" value="250000">
+                </label>
+              </div>
+              <div class="row2">
+                <label>Peak business transactions / hour <small>(blank = derive)</small>
+                  <input name="peakTxHour" type="number" min="0" placeholder="auto">
+                </label>
+                <label>Avg think time per step (s)
+                  <input name="thinkTime" type="number" min="0" step="0.5" value="10">
+                </label>
+              </div>
+              <div class="row2">
+                <label>Annual growth (%)
+                  <input name="growth" type="number" min="0" value="25">
+                </label>
+                <label>Planning horizon (years)
+                  <input name="horizon" type="number" min="1" max="10" value="3">
+                </label>
+              </div>
+              <label>Current data volume (GB)
+                <input name="dataGb" type="number" min="0" value="500">
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Targets</legend>
+              <div class="row2">
+                <label>Page / screen p95 (ms)
+                  <input name="pageP95" type="number" min="50" value="2000">
+                </label>
+                <label>API p95 (ms)
+                  <input name="apiP95" type="number" min="10" value="500">
+                </label>
+              </div>
+              <label>Max acceptable error rate (%)
+                <input name="errorRate" type="number" min="0" step="0.01" value="0.1">
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Compliance</legend>
+              <div class="checks">
+                <label><input type="checkbox" name="compliance" value="gdpr" checked> UK GDPR / DPA 2018</label>
+                <label><input type="checkbox" name="compliance" value="pci"> PCI DSS v4.0</label>
+                <label><input type="checkbox" name="compliance" value="wcag" checked> WCAG 2.2 AA</label>
+                <label><input type="checkbox" name="compliance" value="iso27001"> ISO/IEC 27001</label>
+                <label><input type="checkbox" name="compliance" value="dora"> DORA / FCA operational resilience</label>
+                <label><input type="checkbox" name="compliance" value="nhs"> NHS DSPT</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Categories to include</legend>
+              <div class="checks">
+                <label><input type="checkbox" name="cat" value="Performance" checked> Performance</label>
+                <label><input type="checkbox" name="cat" value="Scalability" checked> Scalability &amp; capacity</label>
+                <label><input type="checkbox" name="cat" value="Availability" checked> Availability</label>
+                <label><input type="checkbox" name="cat" value="Resilience" checked> Resilience &amp; DR</label>
+                <label><input type="checkbox" name="cat" value="Security" checked> Security</label>
+                <label><input type="checkbox" name="cat" value="Accessibility" checked> Accessibility &amp; usability</label>
+                <label><input type="checkbox" name="cat" value="Observability" checked> Observability</label>
+                <label><input type="checkbox" name="cat" value="Maintainability" checked> Maintainability</label>
+                <label><input type="checkbox" name="cat" value="Compatibility" checked> Compatibility</label>
+                <label><input type="checkbox" name="cat" value="Data" checked> Data &amp; retention</label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-block">Generate NFRs</button>
+          </form>
+
+          <div class="gen-output" aria-live="polite">
+            <div class="summary" id="nfr-summary"></div>
+            <div class="out-toolbar">
+              <div class="filters" id="nfr-filters" role="group" aria-label="Filter by category"></div>
+              <div class="exports">
+                <button type="button" class="btn btn-ghost btn-sm" data-export="csv">CSV</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-export="md">Markdown</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-export="copy">Copy</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-export="print">Print</button>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="nfr-table" id="nfr-table">
+                <thead>
+                  <tr><th>ID / priority</th><th>Requirement</th><th>Acceptance criteria &amp; verification</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="disclaimer">Generated requirements are a starting point. Validate targets with your stakeholders, production analytics and architecture before baselining them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section alt">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Independent, hands-on, vendor-neutral</h2>
+          <p>Loadline Assurance is a specialist non-functional testing consultancy. We've led performance and resilience testing for banking, insurance, retail, public-sector and healthcare programmes, from greenfield cloud-native platforms to decades-old mainframe estates.</p>
+          <p>We're tool-agnostic and outcome-focused: you get a clear answer on whether your system is ready, the evidence behind it, and the know-how left with your team.</p>
+        </div>
+        <ul class="ticks">
+          <li>Workload models built from real production data</li>
+          <li>Root-cause analysis, not just graphs</li>
+          <li>Plain-English go-live recommendations</li>
+          <li>Reusable, version-controlled test assets</li>
+          <li>Outside IR35-friendly, outcome-based engagements</li>
+          <li>Available UK-wide, remote or on-site</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Got a go-live date on the horizon?</h2>
+          <p>Tell us about your system and timeline. We'll get back within one working day with how we'd approach it.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label>Name <input name="name" required autocomplete="name"></label>
+          <label>Email <input name="email" type="email" required autocomplete="email"></label>
+          <label>Company <input name="company" autocomplete="organization"></label>
+          <label>How can we help?
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn btn-block" type="submit">Send enquiry</button>
+          <p class="form-note" id="contact-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Loadline Assurance. All rights reserved.</span>
+      <span>Performance · Resilience · Security · Accessibility</span>
+    </div>
+  </footer>
+
+  <script src="js/nfr-generator.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
